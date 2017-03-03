@@ -37,10 +37,25 @@
 ![screen shot 2017-03-03 at 1 12 41 pm](https://cloud.githubusercontent.com/assets/10502797/23569246/1e211546-0013-11e7-874a-f4a20339fac3.png)
 
 * Save file
+
 * Under Configuration Drop down pick Launch Chrome
 
 ![screen shot 2017-03-03 at 1 13 22 pm](https://cloud.githubusercontent.com/assets/10502797/23569272/366bf0d0-0013-11e7-887f-a965b7bf567e.png)
 
-* 12.	Make sure all Chrome windows are closed if you want to attach without first launching chrome.  If you want to keep other chromes open and attach to a different one then manually start a chrome that can be attached to with this command:
+* Make sure all Chrome windows are closed if you want to attach without first launching chrome.  If you want to keep other chromes open and attach to a different one then manually start a chrome that can be attached to with this command:
 
 `/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --remote-debugging-port=9222`
+
+* Click Play button
+
+![screen shot 2017-03-03 at 1 14 48 pm](https://cloud.githubusercontent.com/assets/10502797/23569313/70293b3e-0013-11e7-9ed0-6296079cbcb0.png)
+
+* Set a breakpoint in a ts file by clicking on left of line number
+
+![screen shot 2017-03-03 at 1 15 42 pm](https://cloud.githubusercontent.com/assets/10502797/23569327/8a645600-0013-11e7-9d97-bd54f7a3e964.png)
+
+* Go to page where that line is executed in Chrome
+
+* See it hit the breakpoint and use controls to step through file
+
+![screen shot 2017-03-03 at 1 16 40 pm](https://cloud.githubusercontent.com/assets/10502797/23569348/aede14ee-0013-11e7-8bb1-18c230fc6253.png)
