@@ -1,9 +1,17 @@
-## Pre-canned animations: [Animate.css](https://daneden.github.io/animate.css/)
-
+## Pre-canned animations:
+&#x263A; Open to community feedback &#x263A;
 * Q3 2017 (July - September)
 * Q4 2017 (October - December)
 
+Note: not using but initially taking ideas from [Animate.css](https://daneden.github.io/animate.css/) as a starting point.
+
 #### In progress, planned, and non-planned features
+### General
+| Feature          | Status                              | Docs         | Issue          |
+|------------------|-------------------------------------|--------------|----------------|
+| rotation         |Merged, need convert doc to readme.md|           -  |              - |
+| ...              |                                   - |           -  |              - |
+
 ### Attention Seekers
 | Feature          | Status                              | Docs         | Issue          |
 |------------------|-------------------------------------|--------------|----------------|
@@ -17,5 +25,14 @@
 | tada             |        Not started, planned Q4 2017 |           -  |              - |
 | wobble           |        Not started, planned Q4 2017 |           -  |              - |
 | jello            |        Not started, planned Q4 2017 |           -  |              - |
+| ...              |                                   - |           -  |              - |
 
 ## Pre-canned route animations:
+| Feature          | Status                              | Docs         | Issue          |
+|------------------|-------------------------------------|--------------|----------------|
+| slide left/right |        Not started, planned Q3 2017 |           -  |              - |
+| slide top/bottom |        Not started, planned Q3 2017 |           -  |              - |
+| fade in/out      |            Not started, not planned |           -  |              - |
+| flip in/out      |            Not started, not planned |           -  |              - |
+| circle in/out    |            Not started, not planned |           -  |              - |
+| ...              |                                   - |           -  |              - |
