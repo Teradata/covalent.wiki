@@ -15,7 +15,6 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ### Attention Seekers
 | Feature          | Status                              | Docs         | Issue          |
 |------------------|-------------------------------------|--------------|----------------|
-| rotation         |Merged, need convert doc to readme.md|           -  |              - |
 | bounce           |        Not started, planned Q3 2017 |           -  |              - |
 | flash            |        Not started, planned Q3 2017 |           -  |              - |
 | pulse            |        Not started, planned Q3 2017 |           -  |              - |
