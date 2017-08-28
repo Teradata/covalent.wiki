@@ -9,7 +9,7 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ### General
 | Feature          | Status                              | Docs         | Issue          |
 |-----------------------|-------------------------------------|--------------|----------------|
-| rotation              | Under modification based on feedback|           -  |              - |
+| rotation              |      In-progress, Under modification|           -  |              - |
 | flip (front/back card)|         In-progress, planned Q3 2017|           -  |              - |
 
 ### Attention Seekers
