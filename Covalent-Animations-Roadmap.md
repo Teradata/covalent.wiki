@@ -11,6 +11,8 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 |-----------------------|-------------------------------------|--------------|----------------|
 | rotation              |         In-progress, planned Q3 2017|           -  |              - |
 | flip (front/back card)|         In-progress, planned Q3 2017|           -  |              - |
+| collapse              |         In-progress, planned Q3 2017|           -  |              - |
+| fade                  |         In-progress, planned Q3 2017|           -  |              - |
 
 ### Attention Seekers
 | Feature          | Status                              | Docs         | Issue          |
