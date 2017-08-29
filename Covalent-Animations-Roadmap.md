@@ -7,33 +7,33 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 
 #### In progress, planned, and non-planned features
 ### General
-| Feature          | Status                              | Docs         | Issue          |
-|-----------------------|-------------------------------------|--------------|----------------|
-| rotation              |         In-progress, planned Q3 2017|           -  |              - |
-| flip (front/back card)|         In-progress, planned Q3 2017|           -  |              - |
-| collapse              |         In-progress, planned Q3 2017|           -  |              - |
-| fade                  |         In-progress, planned Q3 2017|           -  |              - |
+| Feature               | Status                              | Docs         | Issue          | Assigned       |
+|-----------------------|-------------------------------------|--------------|----------------|----------------|
+| rotation              |         In-progress, planned Q3 2017|           -  |              - | Steven         |
+| flip (front/back card)|         In-progress, planned Q3 2017|           -  |              - | Steven         |
+| collapse              |         In-progress, planned Q3 2017|           -  |              - | Steven         |
+| fade                  |         In-progress, planned Q3 2017|           -  |              - | Steven         |
 
 ### Attention Seekers
-| Feature          | Status                              | Docs         | Issue          |
-|------------------|-------------------------------------|--------------|----------------|
-| bounce           |        Not started, planned Q3 2017 |           -  |              - |
-| flash            |        Not started, planned Q3 2017 |           -  |              - |
-| pulse            |        Not started, planned Q3 2017 |           -  |              - |
-| rubberBand       |        Not started, planned Q3 2017 |           -  |              - |
-| shake            |        Not started, planned Q4 2017 |           -  |              - |
-| swing            |        Not started, planned Q4 2017 |           -  |              - |
-| tada             |        Not started, planned Q4 2017 |           -  |              - |
-| wobble           |        Not started, planned Q4 2017 |           -  |              - |
-| jello            |        Not started, planned Q4 2017 |           -  |              - |
-| ...              |                                   - |           -  |              - |
+| Feature          | Status                              | Docs         | Issue          | Assigned       |
+|------------------|-------------------------------------|--------------|----------------|----------------|
+| bounce           |        Not started, planned Q3 2017 |           -  |              - |              - |
+| flash            |        Not started, planned Q3 2017 |           -  |              - |              - |
+| pulse            |        Not started, planned Q3 2017 |           -  |              - |              - |
+| rubberBand       |        Not started, planned Q3 2017 |           -  |              - |              - |
+| shake            |        Not started, planned Q4 2017 |           -  |              - |              - |
+| swing            |        Not started, planned Q4 2017 |           -  |              - |              - |
+| tada             |        Not started, planned Q4 2017 |           -  |              - |              - |
+| wobble           |        Not started, planned Q4 2017 |           -  |              - |              - |
+| jello            |        Not started, planned Q4 2017 |           -  |              - |              - |
+| ...              |                                   - |           -  |              - |              - |
 
 ## Pre-canned route animations:
-| Feature          | Status                              | Docs         | Issue          |
-|------------------|-------------------------------------|--------------|----------------|
-| slide left/right |        Not started, planned Q3 2017 |           -  |              - |
-| slide top/bottom |        Not started, planned Q3 2017 |           -  |              - |
-| fade in/out      |            Not started, not planned |           -  |              - |
-| flip in/out      |            Not started, not planned |           -  |              - |
-| circle in/out    |            Not started, not planned |           -  |              - |
-| ...              |                                   - |           -  |              - |
+| Feature          | Status                              | Docs         | Issue          | Assigned       |
+|------------------|-------------------------------------|--------------|----------------|----------------|
+| slide left/right |        Not started, planned Q3 2017 |           -  |              - |              - |
+| slide top/bottom |        Not started, planned Q3 2017 |           -  |              - |              - |
+| fade in/out      |            Not started, not planned |           -  |              - |              - |
+| flip in/out      |            Not started, not planned |           -  |              - |              - |
+| circle in/out    |            Not started, not planned |           -  |              - |              - |
+| ...              |                                   - |           -  |              - |              - |
