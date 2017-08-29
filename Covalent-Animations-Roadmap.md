@@ -19,8 +19,8 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ### Attention Seekers
 | Feature          | Status                              | Docs         | Issue          | Assigned       |
 |------------------|-------------------------------------|--------------|----------------|----------------|
-| bounce           |        Not started, planned Q3 2017 |           -  |              - | Jason          |
-| flash            |        Not started, planned Q3 2017 |           -  |              - | Jason          |
+| bounce           |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
+| flash            |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
 | pulse            |        Not started, planned Q3 2017 |           -  |              - |              - |
 | rubberBand       |        Not started, planned Q3 2017 |           -  |              - |              - |
 | shake            |        Not started, planned Q4 2017 |           -  |              - |              - |
