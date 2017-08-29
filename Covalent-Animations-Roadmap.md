@@ -19,8 +19,8 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ### Attention Seekers
 | Feature          | Status                              | Docs         | Issue          | Assigned       |
 |------------------|-------------------------------------|--------------|----------------|----------------|
-| bounce           |        Not started, planned Q3 2017 |           -  |              - |              - |
-| flash            |        Not started, planned Q3 2017 |           -  |              - |              - |
+| bounce           |        Not started, planned Q3 2017 |           -  |              - | Jason          |
+| flash            |        Not started, planned Q3 2017 |           -  |              - | Jason          |
 | pulse            |        Not started, planned Q3 2017 |           -  |              - |              - |
 | rubberBand       |        Not started, planned Q3 2017 |           -  |              - |              - |
 | shake            |        Not started, planned Q4 2017 |           -  |              - |              - |
@@ -33,8 +33,8 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ## Pre-canned route animations:
 | Feature          | Status                              | Docs         | Issue          | Assigned       |
 |------------------|-------------------------------------|--------------|----------------|----------------|
-| slide left/right |        Not started, planned Q3 2017 |           -  |              - |              - |
-| slide top/bottom |        Not started, planned Q3 2017 |           -  |              - |              - |
+| slide left/right |        Not started, planned Q3 2017 |           -  |              - | Jason          |
+| slide top/bottom |        Not started, planned Q3 2017 |           -  |              - | Jason          |
 | fade in/out      |            Not started, not planned |           -  |              - |              - |
 | flip in/out      |            Not started, not planned |           -  |              - |              - |
 | circle in/out    |            Not started, not planned |           -  |              - |              - |
