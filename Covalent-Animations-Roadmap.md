@@ -21,20 +21,20 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 |------------------|-------------------------------------|--------------|----------------|----------------|
 | bounce           |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
 | flash            |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
-| pulse            |        Not started, planned Q3 2017 |           -  |              - |              - |
-| rubberBand       |        Not started, planned Q3 2017 |           -  |              - |              - |
-| shake            |        Not started, planned Q4 2017 |           -  |              - |              - |
+| pulse            |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
+| headshake        |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
+| jello            |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
 | swing            |        Not started, planned Q4 2017 |           -  |              - |              - |
 | tada             |        Not started, planned Q4 2017 |           -  |              - |              - |
 | wobble           |        Not started, planned Q4 2017 |           -  |              - |              - |
-| jello            |        Not started, planned Q4 2017 |           -  |              - |              - |
+| rubberBand       |        Not started, planned Q4 2017 |           -  |              - |              - |
 | ...              |                                   - |           -  |              - |              - |
 
 ## Pre-canned route animations:
 | Feature          | Status                              | Docs         | Issue          | Assigned       |
 |------------------|-------------------------------------|--------------|----------------|----------------|
-| slide left/right |        Not started, planned Q3 2017 |           -  |              - | Jason          |
-| slide top/bottom |        Not started, planned Q3 2017 |           -  |              - | Jason          |
+| slide left/right |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
+| slide top/bottom |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
 | fade in/out      |            Not started, not planned |           -  |              - |              - |
 | flip in/out      |            Not started, not planned |           -  |              - |              - |
 | circle in/out    |            Not started, not planned |           -  |              - |              - |
