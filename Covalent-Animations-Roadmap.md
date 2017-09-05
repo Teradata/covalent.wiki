@@ -36,6 +36,6 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 | slide left/right |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
 | slide top/bottom |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
 | fade in/out      |            Not started, not planned |           -  |              - |              - |
-| flip in/out      |            Not started, not planned |           -  |              - |              - |
-| circle in/out    |            Not started, not planned |           -  |              - |              - |
+| flip in/out      |            Not started, not planned |           -  |              - | Steven         |
+| circle in/out    |            Not started, not planned |           -  |              - | Steven         |
 | ...              |                                   - |           -  |              - |              - |
