@@ -9,10 +9,10 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ### General
 | Feature               | Status                              | Docs         | Issue          | Assigned       |
 |-----------------------|-------------------------------------|--------------|----------------|----------------|
-| rotation left/right   |         In-progress, planned Q3 2017|           -  |              - | Steven         |
+| rotation left/right   |           Completed, planned Q3 2017|           -  |              - | Steven         |
 | flip front/back       |         In-progress, planned Q3 2017|           -  |              - | Steven         |
-| collapse in/out       |         In-progress, planned Q3 2017|           -  |              - | Steven         |
-| fade in/out           |         In-progress, planned Q3 2017|           -  |              - | Steven         |
+| collapse in/out       |           Completed, planned Q3 2017|           -  |              - | Steven         |
+| fade in/out           |           Completed, planned Q3 2017|           -  |              - | Steven         |
 | slide left/right      |         Not started, planned Q4 2017|           -  |              - |                |
 | slide up/down         |         Not started, planned Q4 2017|           -  |              - |                |
 | hover smooth [pop](https://github.td.teradata.com/storage/user/1574/files/ee4ae536-9978-11e7-98b4-ae5104c3125f)|         Not started, planned Q4 2017|           -  |              - |                |
@@ -20,11 +20,11 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ### Attention Seekers
 | Feature          | Status                              | Docs         | Issue          | Assigned       |
 |------------------|-------------------------------------|--------------|----------------|----------------|
-| bounce           |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
-| flash            |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
-| pulse            |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
-| headshake        |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
-| jello            |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
+| bounce           |          Completed, planned Q3 2017 |           -  |              - | Jason          |
+| flash            |          Completed, planned Q3 2017 |           -  |              - | Jason          |
+| pulse            |          Completed, planned Q3 2017 |           -  |              - | Jason          |
+| headshake        |          Completed, planned Q3 2017 |           -  |              - | Jason          |
+| jello            |          Completed, planned Q3 2017 |           -  |              - | Jason          |
 | swing            |        Not started, planned Q4 2017 |           -  |              - |              - |
 | tada             |        Not started, planned Q4 2017 |           -  |              - |              - |
 | wobble           |        Not started, planned Q4 2017 |           -  |              - |              - |
@@ -34,9 +34,9 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ## Pre-canned route animations:
 | Feature          | Status                              | Docs         | Issue          | Assigned       |
 |------------------|-------------------------------------|--------------|----------------|----------------|
-| slide left/right |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
-| slide top/bottom |        In-progress, planned Q3 2017 |           -  |              - | Jason          |
+| slide left/right |        In-progress, planned Q3 2017 |           -  |              - | Steven         |
+| slide top/bottom |        In-progress, planned Q3 2017 |           -  |              - | Steven         |
 | fade in/out      |            Not started, not planned |           -  |              - |              - |
-| flip in/out      |            Not started, not planned |           -  |              - | Steven         |
-| circle in/out    |            Not started, not planned |           -  |              - | Steven         |
+| flip in/out      |            Not started, not planned |           -  |              - |              - |
+| circle in/out    |            Not started, not planned |           -  |              - |              - |
 | ...              |                                   - |           -  |              - |              - |
