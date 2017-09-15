@@ -15,6 +15,7 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 | fade in/out           |         In-progress, planned Q3 2017|           -  |              - | Steven         |
 | slide left/right      |         Not started, planned Q4 2017|           -  |              - |                |
 | slide up/down         |         Not started, planned Q4 2017|           -  |              - |                |
+| hover smooth [pop](https://github.td.teradata.com/storage/user/1574/files/ee4ae536-9978-11e7-98b4-ae5104c3125f)|         Not started, planned Q4 2017|           -  |              - |                |
 
 ### Attention Seekers
 | Feature          | Status                              | Docs         | Issue          | Assigned       |
