@@ -1,4 +1,6 @@
-## Covalent Coding Standards
+## Coding Standards
+
+## Code Patterns
 
 ### Typescript
 
