@@ -6,8 +6,7 @@
 * On any "Per Page" mat-selects within the paginator add the following inline style <mat-select [style.width.px]="50"
 * Add the z-3 class to FABs <a mat-fab class="mat-fab-position-bottom-right z-3"
 * Add this global style to the app to get select boxes to align correctly when they are within an md-list
-
-`
+```
 .mat-list-item .mat-form-field-type-mat-select .mat-form-field-infix {
 padding-top: 0;
-}`
+}```
