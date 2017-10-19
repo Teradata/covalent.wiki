@@ -13,7 +13,7 @@
 ```
 
 * Remove td-paging-bar-label from everywhere
-* `floatPlaceholder="never"` from the md-select up to the mat-form-field around it
+* Move `floatPlaceholder="never"` from the md-select up to the mat-form-field around it
 * Add this global style to the app to get higher z-index than mat-drawer-content for shadow
 ```
 .mat-toolbar {
