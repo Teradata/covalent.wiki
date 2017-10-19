@@ -8,5 +8,5 @@
 * Add this global style to the app to get select boxes to align correctly when they are within an md-list
 ```
 .mat-list-item .mat-form-field-type-mat-select .mat-form-field-infix {
-padding-top: 0;
+   padding-top: 0;
 }```
