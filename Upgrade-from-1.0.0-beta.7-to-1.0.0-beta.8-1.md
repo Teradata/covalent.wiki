@@ -9,7 +9,8 @@
 ```
 .mat-list-item .mat-form-field-type-mat-select .mat-form-field-infix {
    padding-top: 0;
-}```
+}
+```
 
 * remove td-paging-bar-label from everywhere
 * `floatPlaceholder="never"` from the md-select up to the mat-form-field around it
