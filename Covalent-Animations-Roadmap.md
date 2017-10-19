@@ -34,8 +34,8 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 ## Pre-canned route animations:
 | Feature          | Status                              | Docs         | Issue          | Assigned       |
 |------------------|-------------------------------------|--------------|----------------|----------------|
-| slide left/right |        In-progress, planned Q3 2017 |           -  |              - | Steven         |
-| slide top/bottom |        In-progress, planned Q3 2017 |           -  |              - | Steven         |
+| slide left/right |            Not started, not planned |           -  |              - |              - |
+| slide top/bottom |            Not started, not planned |           -  |              - |              - |
 | fade in/out      |            Not started, not planned |           -  |              - |              - |
 | flip in/out      |            Not started, not planned |           -  |              - |              - |
 | circle in/out    |            Not started, not planned |           -  |              - |              - |
