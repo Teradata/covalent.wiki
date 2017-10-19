@@ -4,7 +4,7 @@
 * Change all md* to mat*, use this tool to do it: https://www.npmjs.com/package/angular-material-prefix-updater
 * Put all mat-select inside a mat-form-field if you want the placeholder and underline & remove inline style width if had it
 * On any "Per Page" mat-selects within the paginator add the following inline style <mat-select [style.width.px]="50"
-* Add the z-3 class to FABs <a mat-fab class="mat-fab-bottom-right fixed z-3"
+* Update the class used on FABs to be: <a mat-fab class="mat-fab-bottom-right fixed z-3"
 * Add this global style to the app to get select boxes to align correctly when they are within an md-list
 ```
 .mat-list-item .mat-form-field-type-mat-select .mat-form-field-infix {
