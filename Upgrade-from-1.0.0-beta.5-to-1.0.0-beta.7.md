@@ -1,4 +1,4 @@
-# Below are the known issues to resolve when upgrading
+## Below are the known issues to resolve when upgrading
 
 * Update package.json dependencies
 * Change all md-list-icon to mdListIcon
