@@ -21,3 +21,4 @@
 }
 ```
 * Make sure any custom ".md" styles are changed to ".mat"
+* Remove td-chip-avatar from chips
