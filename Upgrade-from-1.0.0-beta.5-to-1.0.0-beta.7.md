@@ -5,6 +5,7 @@
 * Change all md-list-avatar to mdListAvatar
 * Change all md-line to mdLine
 * Change all md-list-avatar to mdListAvatar
+* Change all md-card-avatar to mdCardAvatar
 * Change all md-input-container to md-form-field
 * Hamburger menu button must be manually added to td-layout-nav
 * In md-toolbar change `(click)="!media.query('gt-xs') && manageList.close()"` to `[tdLayoutManageListClose]="!media.query('gt-xs')"`
