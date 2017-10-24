@@ -23,3 +23,7 @@
 ```
 * Make sure any custom ".md" styles are changed to ".mat"
 * Remove td-chip-avatar from chips
+* MaterialModule has been removed completely in version 2.0.0-beta.11.  Remove any remaining:
+`import { MaterialModule } from '@angular/material';`
+* MaterialModule has been removed completely in version 2.0.0-beta.11.  Remove any remaining:
+`MaterialModule.forRoot(),`
