@@ -1,7 +1,8 @@
 ## Below are the known issues to resolve when upgrading
 
-* Update package.json dependencies
 * Change all md* to mat*, use this tool to do it: https://www.npmjs.com/package/angular-material-prefix-updater
+ * Make sure to run this tool before updating dependencies below
+* Update package.json dependencies
 * Put all mat-select inside a mat-form-field if you want the placeholder and underline & remove inline style width if had it
 * On any "Per Page" mat-selects within the paginator add the following inline style <mat-select [style.width.px]="50"
 * Update the class used on FABs to be: <a mat-fab class="mat-fab-bottom-right fixed z-3"
