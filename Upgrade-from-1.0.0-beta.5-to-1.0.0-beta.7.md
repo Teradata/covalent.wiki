@@ -12,3 +12,4 @@
 * Paging Bar 
   * Manually add md-select "Per Page"
   * Remove [pageSizes], [pageSizeAll], [pageSizeAllText] inputs
+* If you have issues with mat-form-field not respecting flex, there is a [temporary](https://github.com/angular/material2/pull/7083) workaround until the next release above 2.0.0-beta.12 is out.
