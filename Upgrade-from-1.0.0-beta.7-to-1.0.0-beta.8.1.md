@@ -27,3 +27,4 @@
 `import { MaterialModule } from '@angular/material';`
 * MaterialModule has been removed completely in version 2.0.0-beta.11.  Remove any remaining:
 `MaterialModule.forRoot(),`
+* If you have issues with mat-form-field not respecting flex, there is a temporary workaround until the next release above 2.0.0-beta.12 is out.
