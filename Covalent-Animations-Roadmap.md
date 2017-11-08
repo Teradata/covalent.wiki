@@ -10,11 +10,11 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 | Feature               | Status                              | Docs         | Issue          | Assigned       |
 |-----------------------|-------------------------------------|--------------|----------------|----------------|
 | rotation left/right   |           Completed, planned Q3 2017|           -  |              - | Steven         |
-| flip front/back       |         In-progress, planned Q3 2017|           -  |              - | Steven         |
+| flip front/back       |             Not started, Not planned|           -  |              - | Steven         |
 | collapse in/out       |           Completed, planned Q3 2017|           -  |              - | Steven         |
 | fade in/out           |           Completed, planned Q3 2017|           -  |              - | Steven         |
-| slide left/right      |         Not started, planned Q4 2017|           -  |              - |                |
-| slide up/down         |         Not started, planned Q4 2017|           -  |              - |                |
+| slide left/right      |             Not started, Not planned|           -  |              - |                |
+| slide up/down         |             Not started, Not planned|           -  |              - |                |
 | hover smooth [pop](https://github.td.teradata.com/storage/user/1574/files/ee4ae536-9978-11e7-98b4-ae5104c3125f)|         Not started, planned Q4 2017|           -  |              - |                |
 
 ### Attention Seekers
@@ -25,10 +25,10 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 | pulse            |          Completed, planned Q3 2017 |           -  |              - | Jason          |
 | headshake        |          Completed, planned Q3 2017 |           -  |              - | Jason          |
 | jello            |          Completed, planned Q3 2017 |           -  |              - | Jason          |
-| swing            |        Not started, planned Q4 2017 |           -  |              - |              - |
-| tada             |        Not started, planned Q4 2017 |           -  |              - |              - |
-| wobble           |        Not started, planned Q4 2017 |           -  |              - |              - |
-| rubberBand       |        Not started, planned Q4 2017 |           -  |              - |              - |
+| swing            |            Not started, Not planned |           -  |              - |              - |
+| tada             |            Not started, Not planned |           -  |              - |              - |
+| wobble           |            Not started, Not planned |           -  |              - |              - |
+| rubberBand       |            Not started, Not planned |           -  |              - |              - |
 | ...              |                                   - |           -  |              - |              - |
 
 ## Pre-canned route animations:
