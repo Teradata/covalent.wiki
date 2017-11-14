@@ -1,3 +1,16 @@
 * Update package.json dependencies
 * In app.module.ts add `registerLocaleData(localeEs);` for translations
-* 
+* In any spec files add `registerLocaleData(localeEs);` for translations
+* If using flex on an input field and want it to go below 180 px add this style:
+```
+/deep/ .mat-input-infix.mat-form-field-infix {
+  width: 100%;
+} 
+```
+* Add test.ts to "includes" in src/tsconfig.spec.json:
+```
+"include": [
+   "test.ts",
+   "**/*.spec.*"
+]
+```
