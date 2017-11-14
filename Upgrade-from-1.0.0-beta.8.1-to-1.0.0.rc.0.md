@@ -15,6 +15,7 @@
 ]
 ```
 * Use HttpClient for ngx-translate
+
 `app.module.ts`
 ```
 import { HttpClientModule, HttpClient } from '@angular/common/http';
