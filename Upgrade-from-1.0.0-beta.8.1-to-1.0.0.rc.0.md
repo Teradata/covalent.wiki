@@ -39,3 +39,7 @@ export function createTranslateLoader(httpClient: HttpClient): TranslateLoader {
 }
 ```
 * Change any `ngOutletContext` to `ngTemplateOutletContext`
+* Add to index.html to use standard Roboto font:
+```
+<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">
+```
