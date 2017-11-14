@@ -14,3 +14,26 @@
    "**/*.spec.*"
 ]
 ```
+* Use HttpClient for ngx-translate
+`app.module.ts`
+```
+import { HttpClientModule, HttpClient } from '@angular/common/http';
+...
+imports: [
+HttpClientModule
+]
+...
+loader: {
+          provide: TranslateLoader,
+          useFactory: createTranslateLoader,
+          deps: [HttpClient],
+```
+`translate.ts`
+```
+...
+import { HttpClient } from '@angular/common/http';
+...
+export function createTranslateLoader(httpClient: HttpClient): TranslateLoader {
+ return new TranslateHttpLoader(httpClient, 'app/assets/i18n/', '.json');
+}
+```
