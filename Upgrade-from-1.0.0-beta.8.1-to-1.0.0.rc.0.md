@@ -38,3 +38,4 @@ export function createTranslateLoader(httpClient: HttpClient): TranslateLoader {
  return new TranslateHttpLoader(httpClient, 'app/assets/i18n/', '.json');
 }
 ```
+* Change any `ngOutletContext` to `ngTemplateOutletContext`
