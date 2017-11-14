@@ -35,7 +35,7 @@ loader: {
 import { HttpClient } from '@angular/common/http';
 ...
 export function createTranslateLoader(httpClient: HttpClient): TranslateLoader {
- return new TranslateHttpLoader(httpClient, 'app/assets/i18n/', '.json');
+ return new TranslateHttpLoader(httpClient, 'assets/i18n/', '.json');
 }
 ```
 * Change any `ngOutletContext` to `ngTemplateOutletContext`
