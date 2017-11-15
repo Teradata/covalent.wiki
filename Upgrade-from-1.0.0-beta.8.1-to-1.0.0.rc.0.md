@@ -45,3 +45,4 @@ export function createTranslateLoader(httpClient: HttpClient): TranslateLoader {
 ```
 * For e2e tests make sure to upgrade ts-node in package.json to 3.1.0.  See here:
 https://github.com/Microsoft/TypeScript/issues/16772
+* For aot builds make sure to upgrade rxjs in package.json to 5.5.2
