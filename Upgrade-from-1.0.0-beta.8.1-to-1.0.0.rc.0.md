@@ -43,3 +43,5 @@ export function createTranslateLoader(httpClient: HttpClient): TranslateLoader {
 ```
 <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">
 ```
+* For e2e tests make sure to upgrade ts-node in package.json to 3.1.0.  See here:
+https://github.com/Microsoft/TypeScript/issues/16772
