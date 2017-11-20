@@ -3,6 +3,7 @@
 - Angular & Angular Material 5
 - SSR (server side rendering)
 - a11y (automated platform accessibility testing w/ pa11y)
+- Design Patterns
 - Bugs!
 
 ## 1.1
