@@ -10,7 +10,7 @@ Note: not using but initially taking ideas from [Animate.css](https://daneden.gi
 | Feature               | Status                              | Docs         | Issue          | Assigned       |
 |-----------------------|-------------------------------------|--------------|----------------|----------------|
 | rotation left/right   |           Completed, planned Q3 2017|           -  |              - | Steven         |
-| flip front/back       |             Not started, Not planned|           -  |              - |                |
+| flip front/back       |             Not started, Not planned|           -  |              - | Steven         |
 | collapse in/out       |           Completed, planned Q3 2017|           -  |              - | Steven         |
 | fade in/out           |           Completed, planned Q3 2017|           -  |              - | Steven         |
 | slide left/right      |             Not started, Not planned|           -  |              - |                |
