@@ -3,7 +3,7 @@
 * Q3 2017 (July - September)
 * Q4 2017 (October - December)
 
-Note: not using but initially taking ideas from [Animate.css](https://daneden.github.io/animate.css/) as a starting point.
+Note: not using but initially taking ideas from [Animate.css](https://daneden.github.io/animate.css/), which has a host of great animations, as a starting point. 
 
 #### In progress, planned, and non-planned features
 ### General
