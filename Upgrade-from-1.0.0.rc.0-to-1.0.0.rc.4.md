@@ -21,7 +21,7 @@ export enum OrderBy {
    DESC = 'desc',
 }
 ```
-- Added `list` support for our documentation renderer; Covalent has the proper Angular build format leveraging ng-packagr. Now import directly from our secondary entry points and minimize your build size by cherry picking what you need.
+- Covalent has the proper Angular build format leveraging ng-packagr. Now import directly from our secondary entry points and minimize your build size by cherry picking what you need.
 e.g.
 ```
 import { CovalentLoadingModule } from '@covalent/core/loading';
