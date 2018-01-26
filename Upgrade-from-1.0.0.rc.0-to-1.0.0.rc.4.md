@@ -1,9 +1,9 @@
 - Update package.json dependencies to:
 ```
-  - @angular : 5.2.0
-  - @angular/cli : 1.6.5
-  - @angular/material : 5.1.0
-  - typescript : 2.6.2
+  - @angular : ^5.1.0
+  - @angular/cli : ^1.6.5
+  - @angular/material : ^5.1.0
+  - typescript : ~2.6.2
 ```
 - Leverage typescript string enums to remove the <any> cast e.g.
 ##### Before
