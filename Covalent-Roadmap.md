@@ -1,13 +1,6 @@
-## 1.0 Stable
-
-- Angular & Angular Material 5
-- SSR (server side rendering)
-- a11y (automated platform accessibility testing w/ pa11y)
-- Design Patterns
-- Bugs!
-
 ## 1.x
 
+- Page/Router Animations! ([material motion](https://material.io/guidelines/motion/material-motion.html))
 - Breadcrumbs
 - Text field boxes ([spec](https://material.io/guidelines/components/text-fields.html#text-fields-text-field-boxes))
 - FAB Speed Dial
