@@ -1,4 +1,4 @@
-1. Feature | Issue | Docs
+Feature | Issue | Docs
 --- | --- | ---
 Breadcrumbs | [#1053](https://github.com/Teradata/covalent/issues/1053) | [Docs](https://docs.google.com/document/d/110BHNie-BrLUx5FCzIw7aoibbcMSHHe-mm5kUOI1uHQ/edit?usp=sharing)
 Tabs Select | [#1178](https://github.com/Teradata/covalent/issues/1178) | [Docs](https://docs.google.com/document/d/1H9YchvYHONq7-vl2YIcN5OBRK8TNJM7T3EEMfpRlhl8/edit?usp=sharing)
