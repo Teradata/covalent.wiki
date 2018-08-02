@@ -6,3 +6,4 @@ Timepicker |  [#849](https://github.com/Teradata/covalent/issues/849)<br>[#1054]
 Navigational Stepper | [#1179](https://github.com/Teradata/covalent/issues/1179) | [Docs](https://docs.google.com/document/d/1kKaraKteHcjgUBzAhlT2M7R8BEl1hkP6sknrSA2AL9s/edit?usp=sharing)
 Covalent Flow CLI | [#8](https://github.com/Teradata/covalent-tools/issues/8) | [Docs](https://docs.google.com/document/d/11Gu_OlM8A8BYe5Ea-LDakdjNPhYFxteCWoYfbq8V_a4/edit?usp=sharing)
 Animations Param Enhancement | [#1185](https://github.com/Teradata/covalent/issues/1185) | [Docs](https://docs.google.com/document/d/18QT1kX3GchskE6PlZ3PfNCdv_DPAVoDPZpOS0e1Fan0/edit?usp=sharing)
+Covalent ECharts | [#2](https://github.com/Teradata/covalent-echarts/issues/2) | [Docs] (https://docs.google.com/document/d/1MPsvmy_Uw8_LVw7nbnNNE01suWkxWCjoeL6PiQ2iWxI/edit?usp=sharing)
