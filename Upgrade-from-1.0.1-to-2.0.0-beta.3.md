@@ -12,7 +12,7 @@ Follow these steps to upgrade to Covalent 2.0.0-beta.3 upgrade:
 "@covalent/markdown": "2.0.0-beta.3",
 ```
 
-**Caveats Side note:** 
+**Caveats side note:** 
 
 - The `ng upgrade` command missed a RXJS import file paths mod that needed to occur. Try running your project with `ng serve` and you may see those error too, it's very project setup specific so you may not see any issues.
 - You might have to manually upgrade `@angular/material/cdk` to ^6.x.x if `ng upgrade` doesn't take care of it.
