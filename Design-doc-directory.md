@@ -1,7 +1,7 @@
 Feature | Issue | Docs
 --- | --- | ---
 Advanced Chips Filter | | [Docs](https://docs.google.com/document/d/1k70g0HuJLbjVDHOXmqm-HFWdvernOkvNnCBawTJ5shU/edit?usp=sharing)
-User Profile Management |[1293](https://github.com/Teradata/covalent/issues/1293) | [Docs](https://docs.google.com/document/d/1kJGAPoT3CrwEs4Pj5ijF-pe4nGcFo6LNlcwLQGUIKLk/edit?usp=sharing)
+User Profile Management |[#1293](https://github.com/Teradata/covalent/issues/1293) | [Docs](https://docs.google.com/document/d/1kJGAPoT3CrwEs4Pj5ijF-pe4nGcFo6LNlcwLQGUIKLk/edit?usp=sharing)
 Breadcrumbs | [#1053](https://github.com/Teradata/covalent/issues/1053) | [Docs](https://docs.google.com/document/d/110BHNie-BrLUx5FCzIw7aoibbcMSHHe-mm5kUOI1uHQ/edit?usp=sharing)
 Tabs Select | [#1178](https://github.com/Teradata/covalent/issues/1178) | [Docs](https://docs.google.com/document/d/1H9YchvYHONq7-vl2YIcN5OBRK8TNJM7T3EEMfpRlhl8/edit?usp=sharing)
 Timepicker |  [#849](https://github.com/Teradata/covalent/issues/849)<br>[#1054](https://github.com/Teradata/covalent/issues/1054) | [Docs](https://docs.google.com/document/d/1yB2RBD8VQUc_TF5vA00I2Uas54C8DbQ0yY2T9kc81YQ/edit?usp=sharing)
