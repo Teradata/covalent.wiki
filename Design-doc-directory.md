@@ -1,6 +1,6 @@
 Feature | Issue | Docs
 --- | --- | ---
-Advanced Chips Filter | | [Docs](https://docs.google.com/document/d/1k70g0HuJLbjVDHOXmqm-HFWdvernOkvNnCBawTJ5shU/edit?usp=sharing)
+Advanced Chips Filter | [#1294](https://github.com/Teradata/covalent/issues/1294)| [Docs](https://docs.google.com/document/d/1k70g0HuJLbjVDHOXmqm-HFWdvernOkvNnCBawTJ5shU/edit?usp=sharing)
 User Profile Management |[#1293](https://github.com/Teradata/covalent/issues/1293) | [Docs](https://docs.google.com/document/d/1kJGAPoT3CrwEs4Pj5ijF-pe4nGcFo6LNlcwLQGUIKLk/edit?usp=sharing)
 Breadcrumbs | [#1053](https://github.com/Teradata/covalent/issues/1053) | [Docs](https://docs.google.com/document/d/110BHNie-BrLUx5FCzIw7aoibbcMSHHe-mm5kUOI1uHQ/edit?usp=sharing)
 Tabs Select | [#1178](https://github.com/Teradata/covalent/issues/1178) | [Docs](https://docs.google.com/document/d/1H9YchvYHONq7-vl2YIcN5OBRK8TNJM7T3EEMfpRlhl8/edit?usp=sharing)
