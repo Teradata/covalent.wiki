@@ -52,7 +52,7 @@ After:
 <td-expansion-panel-group multi>
 ```
 
-**Breaking change: Animation functions (3/4):**
+**Breaking change: Animation directives (3/4):**
 
 We are favoring our pre-canned animations instead of the directives. 
 
@@ -77,7 +77,7 @@ import { tdCollapseAnimation, tdFadeInOutAnimation } from '@covalent/core/common
 <div [@tdFadeInOut]="boolean">
 ```
 
-**Breaking change: Animations (4/4):**
+**Breaking change: Animation functions (4/4):**
 
 Remove deprecated animation functions. Function animations will no longer be part of covalent, please use the animation constants moving forward. **This applies to all Covalent animation helpers, not just the example below.**
 
