@@ -16,27 +16,30 @@ Follow these steps to upgrade to Covalent 2.0.0:
 "@covalent/text-editor": "2.0.0",
 ```
 - [ ] Resolve Covalent specific breaking changes listed below
-__________
-**Fix Covalent breaking change (1/4):**
 
-We are favoring our pre-canned animations instead of the directives. The migration steps are the following:
+**Breaking change: Animations (1/4):**
 
-Before:
+We are favoring our pre-canned animations instead of the directives. 
+
+### Before:
+
+HTML:
 ```
 <div [tdToggle]="boolean">
 <div [tdFade]="boolean">
 ```
 
-After:
+### After:
 
-typescript:
+TypeScript:
 ```
 import { tdCollapseAnimation, tdFadeInOutAnimation } from '@covalent/core/common'
 ...
   animations: [ tdCollapseAnimation, tdFadeInOutAnimation ],
 })
 ```
-html:
+
+HTML:
 ```
 <div [@tdCollapse]="boolean">
 <div [@tdFadeInOut]="boolean">
