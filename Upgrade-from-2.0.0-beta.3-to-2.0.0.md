@@ -17,7 +17,7 @@ Follow these steps to upgrade to Covalent 2.0.0:
 ```
 - [ ] Resolve Covalent specific breaking changes listed below
 
-**Breaking change: Animations (1/4):**
+**Breaking change: Animation functions (1/4):**
 
 We are favoring our pre-canned animations instead of the directives. 
 
@@ -60,9 +60,7 @@ After:
 import { HttpInterceptorService, CovalentHttpModule } from '@covalent/http-deprec';
 ```
 
-
-____________
-**Fix Covalent breaking change (3/4):**
+**Breaking change: http (3/4):**
 
 Remove deprecated animation functions. Function animations will no longer be part of covalent, please use the animation constants moving forward. This applies to all Covalent animation helpers, not just the example below.
 
@@ -78,8 +76,8 @@ After:
 tdCollapseAnimation
 ```
 Additional Usage info [here](https://teradata.github.io/covalent/#/components/animations)
-____________
-**Fix Covalent breaking change (4/4):**
+
+**Breaking change: td-expansion-panel-group (4/4):**
 
 With the new `multi` input in `td-expansion-panel-group`, the expansions will be accordion by default (`[multi]="false"`). So if you want to keep the same behavior, please add `multi` as an input.
 
@@ -94,6 +92,3 @@ After:
 ```html
 <td-expansion-panel-group multi>
 ```
-
-__________
-
