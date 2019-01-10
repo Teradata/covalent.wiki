@@ -3,13 +3,15 @@ Follow these steps to upgrade to Covalent 2.0.0:
   - [ ] Select Angular version upgrade from `6.0` (which Covalent 2.0.0-beta.3 is using) to `7.0` (which Covalent 2.0.0 is using)
   - [ ] Select other options respective of your projects configuration
   - [ ] Complete all the steps indicated
-- [ ] Upgrade the Covalent packages respective of yarn/npm tooling to:
+- [ ] Upgrade the the following Covalent packages if they apply to your project to their new versions:
 ```
+"@covalent/code-editor": "2.0.2", 
 "@covalent/core": "2.0.0",
 "@covalent/dynamic-forms": "2.0.0",
 "@covalent/highlight": "2.0.0",
 "@covalent/http": "2.0.0",
 "@covalent/markdown": "2.0.0",
+"@covalent/text-editor": "2.0.0",
 ```
 - [ ] Resolve Covalent specific breaking changes listed below
 __________
