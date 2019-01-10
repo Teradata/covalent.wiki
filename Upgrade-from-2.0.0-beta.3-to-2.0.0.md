@@ -54,7 +54,7 @@ After:
 
 **Breaking change #3: Animation directives:**
 
-We are favoring our pre-canned animations instead of the directives. 
+We are favoring our pre-canned animations instead of the directives. **This applies to all Covalent animations, not just the examples below.**
 
 Before:
 
@@ -79,7 +79,7 @@ import { tdCollapseAnimation, tdFadeInOutAnimation } from '@covalent/core/common
 
 **Breaking change #4: Animation functions:**
 
-Remove deprecated animation functions. Function animations will no longer be part of covalent, please use the animation constants moving forward. **This applies to all Covalent animation helpers, not just the example below.**
+Remove deprecated animation functions. Function animations will no longer be part of covalent, please use the animation constants moving forward. **This applies to all Covalent animations, not just the example below.**
 
 For example:
 
