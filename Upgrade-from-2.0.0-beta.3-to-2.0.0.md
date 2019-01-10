@@ -3,11 +3,13 @@ Follow these steps to upgrade to Covalent 2.0.0:
   - [ ] Select Angular version upgrade from `6.0` (which Covalent 2.0.0-beta.3 is using) to `7.0` (which Covalent 2.0.0 is using)
   - [ ] Select other options respective of your projects configuration
   - [ ] Complete all the steps indicated
-- [ ] Upgrade the the following Covalent packages if they apply to your project to their new versions:
+- [ ] Upgrade the Covalent packages applicable to your project to their new versions:
 ```
 "@covalent/code-editor": "2.0.2", 
 "@covalent/core": "2.0.0",
 "@covalent/dynamic-forms": "2.0.0",
+"@covalent/echarts": "2.0.0",
+"@covalent/flavored-markdown": "2.0.0",
 "@covalent/highlight": "2.0.0",
 "@covalent/http": "2.0.0",
 "@covalent/markdown": "2.0.0",
@@ -43,7 +45,7 @@ html:
 _____________
 **Fix Covalent breaking change (2/4):**
 
-There are major changes with our http module since `@angular/http` will be removed soon from the angular framework so we are moving to `@angular/common/http`.
+There are major changes to the `@covalent/http` module since `@angular/http` will soon be deprecated. So we are moving to `@angular/common/http`.
 
 If you still want to keep using the deprecated version of `http` that uses `@angular/http`, you can do so by installing `@covalent/http-deprec`.
 
