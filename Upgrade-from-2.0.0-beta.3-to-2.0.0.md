@@ -23,34 +23,30 @@ We are favoring our pre-canned animations instead of the directives.
 
 Before:
 
-HTML:
-```
+```html
 <div [tdToggle]="boolean">
 <div [tdFade]="boolean">
 ```
 
 After:
 
-TypeScript:
-```
+```typescript
 import { tdCollapseAnimation, tdFadeInOutAnimation } from '@covalent/core/common'
 ...
   animations: [ tdCollapseAnimation, tdFadeInOutAnimation ],
 })
 ```
 
-HTML:
-```
+```html
 <div [@tdCollapse]="boolean">
 <div [@tdFadeInOut]="boolean">
 ```
 
-_____________
-**Fix Covalent breaking change (2/4):**
+**Breaking change: http (2/4):**
 
-There are major changes to the `@covalent/http` module since `@angular/http` will soon be deprecated. So we are moving to `@angular/common/http`.
+There are major changes to the `@covalent/http` module Since `@angular/http` will soon be deprecated, the implementation of `@covalent/http` was changed to use `@angular/common/http`.
 
-If you still want to keep using the deprecated version of `http` that uses `@angular/http`, you can do so by installing `@covalent/http-deprec`.
+If you still want to keep using the deprecated version of `@covalent/http` that uses `@angular/http`, you can do so by installing `@covalent/http-deprec`.
 
 Before:
 
