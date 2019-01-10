@@ -79,7 +79,9 @@ import { tdCollapseAnimation, tdFadeInOutAnimation } from '@covalent/core/common
 
 **Breaking change: Animations (4/4):**
 
-Remove deprecated animation functions. Function animations will no longer be part of covalent, please use the animation constants moving forward. This applies to all Covalent animation helpers, not just the example below.
+Remove deprecated animation functions. Function animations will no longer be part of covalent, please use the animation constants moving forward. **This applies to all Covalent animation helpers, not just the example below.**
+
+For example:
 
 Before:
 
