@@ -17,7 +17,42 @@ Follow these steps to upgrade to Covalent 2.0.0:
 ```
 - [ ] Resolve Covalent specific breaking changes listed below
 
-**Breaking change: Animation functions (1/4):**
+
+**Breaking change: http (1/4):**
+
+Since `@angular/http` will soon be deprecated, the implementation of `@covalent/http` was changed to use `@angular/common/http` under the covers.
+
+If you still want to keep using the deprecated version of `http` that uses `@angular/http`, you can do so by installing `@covalent/http-deprec`. 
+
+Before:
+
+```typescript
+import { HttpInterceptorService, CovalentHttpModule } from '@covalent/http';
+```
+
+After:
+
+```typescript
+import { HttpInterceptorService, CovalentHttpModule } from '@covalent/http-deprec';
+```
+
+**Breaking change: td-expansion-panel-group (2/4):**
+
+With the new `multi` input in `td-expansion-panel-group`, the expansions will be accordion by default (`[multi]="false"`). So if you want to keep the same behavior, please add `multi` as an input.
+
+Before: 
+
+```html
+<td-expansion-panel-group>
+```
+
+After:
+
+```html
+<td-expansion-panel-group multi>
+```
+
+**Breaking change: Animation functions (3/4):**
 
 We are favoring our pre-canned animations instead of the directives. 
 
@@ -42,25 +77,7 @@ import { tdCollapseAnimation, tdFadeInOutAnimation } from '@covalent/core/common
 <div [@tdFadeInOut]="boolean">
 ```
 
-**Breaking change: http (2/4):**
-
-Since `@angular/http` will soon be deprecated, the implementation of `@covalent/http` was changed to use `@angular/common/http` under the covers.
-
-If you still want to keep using the deprecated version of `http` that uses `@angular/http`, you can do so by installing `@covalent/http-deprec`. 
-
-Before:
-
-```typescript
-import { HttpInterceptorService, CovalentHttpModule } from '@covalent/http';
-```
-
-After:
-
-```typescript
-import { HttpInterceptorService, CovalentHttpModule } from '@covalent/http-deprec';
-```
-
-**Breaking change: Animations (3/4):**
+**Breaking change: Animations (4/4):**
 
 Remove deprecated animation functions. Function animations will no longer be part of covalent, please use the animation constants moving forward. This applies to all Covalent animation helpers, not just the example below.
 
@@ -76,19 +93,3 @@ After:
 tdCollapseAnimation
 ```
 Additional Usage info [here](https://teradata.github.io/covalent/#/components/animations)
-
-**Breaking change: td-expansion-panel-group (4/4):**
-
-With the new `multi` input in `td-expansion-panel-group`, the expansions will be accordion by default (`[multi]="false"`). So if you want to keep the same behavior, please add `multi` as an input.
-
-Before: 
-
-```html
-<td-expansion-panel-group>
-```
-
-After:
-
-```html
-<td-expansion-panel-group multi>
-```
