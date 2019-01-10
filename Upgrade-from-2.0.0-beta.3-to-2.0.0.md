@@ -44,9 +44,9 @@ import { tdCollapseAnimation, tdFadeInOutAnimation } from '@covalent/core/common
 
 **Breaking change: http (2/4):**
 
-Since `@angular/http` will soon be deprecated, the implementation of `@covalent/http` was changed to use `@angular/common/http`.
+Since `@angular/http` will soon be deprecated, the implementation of `@covalent/http` was changed to use `@angular/common/http` under the covers.
 
-If you still want to keep using the deprecated version of `@covalent/http` that uses `@angular/http`, you can do so by installing `@covalent/http-deprec`.
+If you still want to keep using the deprecated version of `http` that uses `@angular/http`, you can do so by installing `@covalent/http-deprec`. 
 
 Before:
 
@@ -60,7 +60,7 @@ After:
 import { HttpInterceptorService, CovalentHttpModule } from '@covalent/http-deprec';
 ```
 
-Our new `http` module has a different usage and uses `@angular/common/http` under the covers.
+
 ____________
 **Fix Covalent breaking change (3/4):**
 
