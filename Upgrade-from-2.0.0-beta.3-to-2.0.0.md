@@ -21,7 +21,7 @@ Follow these steps to upgrade to Covalent 2.0.0:
 
 We are favoring our pre-canned animations instead of the directives. 
 
-### Before:
+Before:
 
 HTML:
 ```
@@ -29,7 +29,7 @@ HTML:
 <div [tdFade]="boolean">
 ```
 
-### After:
+After:
 
 TypeScript:
 ```
