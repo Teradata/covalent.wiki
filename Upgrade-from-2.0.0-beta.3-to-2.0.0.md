@@ -1,5 +1,5 @@
 Follow these steps to upgrade to Covalent 2.0.0: 
-- [ ] Go here [https://update.angular.io](https://update.angular.io) and upgrade to Angular 7 as needed by Covalent 2.0.0
+- [ ] Visit the [Angular Upgrade Guide](https://update.angular.io) to upgrade to Angular 7
   - [ ] Select Angular version upgrade from `6.0` (which Covalent 2.0.0-beta.3 is using) to `7.0` (which Covalent 2.0.0 is using)
   - [ ] Select other options respective of your projects configuration
   - [ ] Complete all the steps indicated
