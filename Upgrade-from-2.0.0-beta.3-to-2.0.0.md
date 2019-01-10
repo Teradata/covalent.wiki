@@ -60,7 +60,7 @@ After:
 import { HttpInterceptorService, CovalentHttpModule } from '@covalent/http-deprec';
 ```
 
-**Breaking change: http (3/4):**
+**Breaking change: Animations (3/4):**
 
 Remove deprecated animation functions. Function animations will no longer be part of covalent, please use the animation constants moving forward. This applies to all Covalent animation helpers, not just the example below.
 
