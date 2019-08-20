@@ -11,3 +11,5 @@ Animations Param Enhancement | [#1185](https://github.com/Teradata/covalent/issu
 Covalent ECharts | [#2](https://github.com/Teradata/covalent-echarts/issues/2)  | [Docs](https://docs.google.com/document/d/1MPsvmy_Uw8_LVw7nbnNNE01suWkxWCjoeL6PiQ2iWxI/edit?usp=sharing)
 Covalent Echart nPath/Tree | [#17](https://github.com/Teradata/covalent-echarts/issues/17)  | [Docs](https://docs.google.com/document/d/1zwtoxvXHIbrQgPDemQNB0coJ6lmn30uzTnJ_Ufs7__g/edit?invite=CMfawIQF&ts=5bcddb12#heading=h.49dpf0u4wf8k)
 Covalent ECharts Graph series type (Packed Bubbles) | [#6](https://github.com/Teradata/covalent-echarts/issues/6)  | [Docs](https://docs.google.com/document/d/1oJrW6LTq3bvIyrpuUb4J6VpI7fAlk_VXhAaoiArF478/edit?usp=sharing)
+Help component |   | [Docs](https://github.com/Teradata/covalent/blob/1d9a252316bcc5046c935cca9ac6335436c1b872/src/platform/experimental/help/help-spec.md)
+
