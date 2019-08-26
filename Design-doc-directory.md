@@ -12,5 +12,5 @@ Covalent ECharts | [#2](https://github.com/Teradata/covalent-echarts/issues/2)  
 Covalent Echart nPath/Tree | [#17](https://github.com/Teradata/covalent-echarts/issues/17)  | [Docs](https://docs.google.com/document/d/1zwtoxvXHIbrQgPDemQNB0coJ6lmn30uzTnJ_Ufs7__g/edit?invite=CMfawIQF&ts=5bcddb12#heading=h.49dpf0u4wf8k)
 Covalent ECharts Graph series type (Packed Bubbles) | [#6](https://github.com/Teradata/covalent-echarts/issues/6)  | [Docs](https://docs.google.com/document/d/1oJrW6LTq3bvIyrpuUb4J6VpI7fAlk_VXhAaoiArF478/edit?usp=sharing)
 Help component |  [#1388](https://github.com/Teradata/covalent/issues/1388) | [Docs](https://github.com/Teradata/covalent/blob/1d9a252316bcc5046c935cca9ac6335436c1b872/src/platform/experimental/help/help-spec.md)
-Drag & Drop Dashboard |  [#1469](https://github.com/Teradata/covalent/issues/1469) | [Docs]()
+Drag & Drop Dashboard |  [#1469](https://github.com/Teradata/covalent/issues/1469) | [Docs](https://docs.google.com/document/d/1izl4zgD-JjdKgkrxbpIlm5Ay1uhH_pwttcQySlEVCUQ/edit)
 
