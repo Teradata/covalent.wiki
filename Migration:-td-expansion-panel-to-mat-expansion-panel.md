@@ -2,10 +2,11 @@
   
 Migrating to mat-expansion panel starts with using the `mat-expansion-panel` tag. 
 
-To see inputs outputs and methods for `mat-expansion-panel` visit: [https://material.angular.io/components/expansion/api](https://material.angular.io/components/expansion/api)
+To see inputs outputs and methods for `mat-expansion-panel` visit the [API reference for Angular Material expansion](https://material.angular.io/components/expansion/api).
 
 ## Label and sub-label differences
-* `<mat-expansion-panel>` breaks down label and sub label into its own custom tags that live as children of `mat-expansion-panel-header`
+* `<mat-expansion-panel>` places what was known as **label** and **sublabel** inside the `<mat-expansion-panel-header>` tag.
+  * Inside `<mat-expansion-panel-header>` label and sub label are broken down into custom tags that live as siblings they are renamed as follows.
 	* For label use: `mat-panel-title`
 	* For sublabel use: `mat-panel-description`
 
