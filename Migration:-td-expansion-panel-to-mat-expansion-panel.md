@@ -34,4 +34,4 @@ After
 ```
 
 ## Resources
-To learn more about mat-expansion-panel visit the [Angular Material Docs](https://material.angular.io/components/expansion/api) site.
+To learn more about mat-expansion-panel visit the [Angular Material Docs](https://material.angular.io/components/expansion/overview) site.
